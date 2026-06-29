@@ -1,0 +1,96 @@
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:'Poppins',sans-serif;
+}
+
+body{
+    min-height:100vh;
+    background:#0f172a;
+    color:#fff;
+}
+
+.bg{
+    position:fixed;
+    inset:0;
+    background:
+    radial-gradient(circle at top left,#f59e0b55,transparent 40%),
+    radial-gradient(circle at bottom right,#3b82f655,transparent 40%),
+    linear-gradient(135deg,#020617,#0f172a,#111827);
+    z-index:-1;
+}
+
+.container{
+    width:92%;
+    max-width:1100px;
+    margin:auto;
+    padding:50px 0;
+}
+
+.header{
+    text-align:center;
+    margin-bottom:30px;
+}
+
+.header h1{
+    font-size:38px;
+}
+
+.header p{
+    color:#cbd5e1;
+}
+
+.grid{
+    display:grid;
+    grid-template-columns:350px 1fr;
+    gap:30px;
+}
+
+.card{
+    background:rgba(255,255,255,.06);
+    border:1px solid rgba(255,255,255,.1);
+    backdrop-filter:blur(18px);
+    border-radius:18px;
+    padding:25px;
+}
+
+.field{
+    margin-bottom:15px;
+}
+
+label{
+    display:block;
+    margin-bottom:8px;
+    font-weight:600;
+}
+
+input{
+    width:100%;
+    padding:14px;
+    border:none;
+    border-radius:10px;
+    background:#111827;
+    color:#fff;
+    outline:none;
+}
+
+button{
+    width:100%;
+    padding:14px;
+    margin-top:10px;
+    border:none;
+    border-radius:10px;
+    cursor:pointer;
+    font-weight:600;
+    background:linear-gradient(135deg,#f59e0b,#3b82f6);
+    color:#fff;
+}
+
+.invoice-box{
+    background:#111827;
+    padding:15px;
+    border-radius:10px;
+    margin-top:10px;
+    min-height:150px;
+}

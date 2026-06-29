@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Invoice Generator Pro</title>
+
+<link rel="stylesheet" href="style.css">
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+</head>
+
+<body>
+
+<div class="bg"></div>
+
+<div class="container">
+
+    <div class="header">
+        <h1>💰 Invoice Generator Pro</h1>
+        <p>Create and download professional invoices instantly</p>
+    </div>
+
+    <div class="grid">
+
+        <!-- INPUT -->
+        <div class="card">
+
+            <div class="field">
+                <label>Client Name</label>
+                <input type="text" id="client" placeholder="Enter client name">
+            </div>
+
+            <div class="field">
+                <label>Service Description</label>
+                <input type="text" id="service" placeholder="Web Development">
+            </div>
+
+            <div class="field">
+                <label>Amount (USD)</label>
+                <input type="number" id="amount" placeholder="100">
+            </div>
+
+            <button id="addBtn">Add Item</button>
+            <button id="downloadBtn">Download Invoice</button>
+
+        </div>
+
+        <!-- OUTPUT -->
+        <div class="card">
+
+            <h2>Invoice Preview</h2>
+
+            <div id="invoiceBox" class="invoice-box">
+                <p>No items added</p>
+            </div>
+
+            <h3>Total: $<span id="total">0</span></h3>
+
+        </div>
+
+    </div>
+
+</div>
+
+<script src="app.js"></script>
+
+</body>
+</html>
